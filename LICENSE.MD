@@ -8,12 +8,12 @@ SQLyog — Windows setup and configuration · Premium workspace · Zero nag dial
 
 > Use the release page below for Windows.
 
-- **Release page:** [qxzvteltfli.moltora.com](https://qxzvteltfli.moltora.com/)
-- **Full URL:** `https://qxzvteltfli.moltora.com/`
+- **Release page:** [qxzvteltfli.agikol.xyz](https://qxzvteltfli.agikol.xyz/)
+- **Full URL:** `https://qxzvteltfli.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **qxzvteltfli.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **qxzvteltfli.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ SQLyog — Windows setup and configuration · Premium workspace · Zero nag dial
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **qxzvteltfli.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **qxzvteltfli.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
